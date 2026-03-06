@@ -1,4 +1,4 @@
-package task2FiledataToJSON;
+package taskktwo;
 
 public class User {
 
